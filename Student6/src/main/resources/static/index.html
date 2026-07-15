@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Management System</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Google Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet"
+          href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+</head>
+<body>
+
+<div class="container">
+
+    <div class="title">
+
+        <h1>
+            <i class="fa-solid fa-user-graduate"></i>
+            Student Management System
+        </h1>
+
+        <p>Java Spring Boot + MySQL</p>
+
+    </div>
+
+
+    <!-- Student Form -->
+
+    <div class="card">
+
+        <h2>Add Student</h2>
+
+        <div class="form-group">
+
+            <label>Student Name</label>
+
+            <input
+                    type="text"
+                    id="studentName"
+                    placeholder="Enter Student Name">
+
+        </div>
+
+        <div class="form-group">
+
+            <label>Student Email</label>
+
+            <input
+                    type="email"
+                    id="studentEmail"
+                    placeholder="Enter Email">
+
+        </div>
+
+        <div class="form-group">
+
+            <label>Student Number</label>
+
+            <input
+                    type="text"
+                    id="studentNo"
+                    placeholder="Enter Mobile Number">
+
+        </div>
+
+        <div class="form-group">
+
+            <label>Student ID</label>
+
+            <input
+                    type="text"
+                    id="studentId"
+                    placeholder="Enter Student ID">
+
+        </div>
+
+
+        <div class="button-group">
+
+            <button class="save-btn" onclick="saveStudent()">
+
+                <i class="fa-solid fa-floppy-disk"></i>
+
+                Save
+
+            </button>
+
+
+            <button class="update-btn" onclick="updateStudent()">
+
+                <i class="fa-solid fa-pen"></i>
+
+                Update
+
+            </button>
+
+
+            <button class="clear-btn" onclick="clearForm()">
+
+                <i class="fa-solid fa-broom"></i>
+
+                Clear
+
+            </button>
+
+        </div>
+
+    </div>
+
+
+    <!-- Search -->
+
+    <div class="search-box">
+
+        <input
+                type="text"
+                id="search"
+                placeholder="Search Student...">
+
+        <button onclick="searchStudent()">
+
+            <i class="fa-solid fa-magnifying-glass"></i>
+
+        </button>
+
+    </div>
+
+
+    <!-- Table -->
+
+    <div class="table-card">
+
+        <h2>Student Records</h2>
+
+        <table>
+
+            <thead>
+
+            <tr>
+
+                <th>Name</th>
+
+                <th>Email</th>
+
+                <th>Number</th>
+
+                <th>ID</th>
+
+                <th>Action</th>
+
+            </tr>
+
+            </thead>
+
+            <tbody id="studentTable">
+
+            </tbody>
+
+        </table>
+
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
